@@ -1,4 +1,4 @@
-The gem is available as open source under the terms of the [MIT License](http://opensource.org/licenses/MIT).
+This gem is available as open source under the terms of the [MIT License](http://opensource.org/licenses/MIT).
 
 ```
 Copyright 2018 Nexaas <admin@nexaas.com>

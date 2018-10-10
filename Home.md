@@ -6,7 +6,7 @@ Nexaas ID OAuth2 Strategy for OmniAuth.
 
 Add this line to your application’s `Gemfile`:
 
-```sh
+```ruby
 gem 'omniauth-nexaas_id'
 ```
 

@@ -1,6 +1,6 @@
 # Omniauth::NexaasID
 
-Nexaas ID OAuth2 Strategy for OmniAuth.
+Nexaas ID OAuth2 Strategy for [OmniAuth](https://github.com/omniauth/omniauth-oauth2).
 
 ## Installation
 

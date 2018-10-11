@@ -1,7 +1,7 @@
 ## Example resource
 
 ```ruby
-> request.env['omniauth.data']
+irb> request.env['omniauth.data']
 {
   "provider" => :nexaas_id,
   "uid" => "311117c9-66fb-477b-b439-557b574b4c36",

@@ -43,7 +43,7 @@
 }
 ```
 
-## Keys explanation
+## Keys’ explanation
 
 - `provider`: always `:nexaas_id`
 - `uuid`: identity’s identifier

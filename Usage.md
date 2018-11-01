@@ -16,7 +16,7 @@ Rails.application.config.middleware.use OmniAuth::Builder do
 end
 ```
 
-If you need user’s all e-mails, you need to pass another parameter to the configuration:
+If you want user’s all e-mails, you need to pass another parameter to the configuration:
 
 ```ruby
 Rails.application.config.middleware.use OmniAuth::Builder do

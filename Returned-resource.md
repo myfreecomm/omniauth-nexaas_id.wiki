@@ -12,6 +12,7 @@ irb> request.env['omniauth.data']
     },
     "fullname" => "John Doe",
     "email" => "john.doe@example.com",
+    "emails" => ["john.doe@example.com"],
     "picture_url" => "https://sandbox.id.nexaas.com/images/avatar/311117c9-66fb-477b-b439-557b574b4c36?size=140"
   },
   "credentials" => {
@@ -28,6 +29,7 @@ irb> request.env['omniauth.data']
       "last_name" => "Doe",
       "nickname" => "johndoe",
       "email" => "john.doe@example.com",
+      "emails" => nil,
       "birth" => "1970-01-01",
       "gender" => "other",
       "language" => "en",
@@ -52,7 +54,8 @@ irb> request.env['omniauth.data']
 - `info.name.first`: identity’s first name
 - `info.name.last`: identity’s last name
 - `info.fullname`: identity’s full name
-- `info.email`: identity’s main email
+- `info.email`: identity’s main e-mail
+- `info.emails`: list of all identity’s e-mails (need `list_emails: true` parameter)
 - `info.picture_url`: identity’s profile picture URL
 - `credentials.token`: access token
 - `credentials.refresh_token`: refresh token

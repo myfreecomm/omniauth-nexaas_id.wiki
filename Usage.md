@@ -20,6 +20,6 @@ If you need user’s all e-mails, you need to pass another parameter to the conf
 
 ```ruby
 Rails.application.config.middleware.use OmniAuth::Builder do
-  provider :nexaas_id, ENV['NEXAAS_ID_TOKEN'], ENV['NEXAAS_ID_SECRET'], client_options: { site: ENV['NEXAAS_ID_URL'] }, list_emails: true
+  provider :nexaas_id, ENV['NEXAAS_ID_TOKEN'], ENV['NEXAAS_ID_SECRET'], client_options: { site: ENV['NEXAAS_ID_URL'], list_emails: true }
 end
 ```

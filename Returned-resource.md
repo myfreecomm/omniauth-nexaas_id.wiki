@@ -55,7 +55,7 @@ irb> request.env['omniauth.data']
 - `info.name.last`: identity’s last name
 - `info.fullname`: identity’s full name
 - `info.email`: identity’s main e-mail
-- `info.emails`: list of all identity’s e-mails (need `list_emails: true` parameter)
+- `info.emails`: list of identity’s all e-mails (need `list_emails: true` parameter)
 - `info.picture_url`: identity’s profile picture URL
 - `credentials.token`: access token
 - `credentials.refresh_token`: refresh token
